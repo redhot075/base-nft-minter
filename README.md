@@ -1,12 +1,46 @@
-# Base NFT Minter Starter\n\nERC721 minter for Base Sepolia/Mainnet. Deploy + mint NFTs.\n\n## Quick Start\n1. Install: \`npm init -y && npm i hardhat @nomicfoundation/hardhat-toolbox @openzeppelin/contracts\`\n2. Config: Edit hardhat.config.js (private key)\n3. Deploy: \`npx hardhat run scripts/deploy.js --network baseSepolia\`\n4. Mint: Call mint(tokenId, uri) on contract\n\nSee full guide below.
+# Base NFT Minter Starter Kit
 
-## Verification
+ERC721 minter for Base L2 (Sepolia/Mainnet). Deploy + mint NFTs with URI support.
 
-1. Build: `npx hardhat compile`
-2. Deploy: `npx hardhat run scripts/deploy.js --network baseSepolia`
-3. Verify on Base Sepolia Etherscan (paste tx hash)
+## Quick Start
 
-## Mint Example
+1. **Install deps:**
+   ```
+   npm init -y
+   npm i hardhat @nomicfoundation/hardhat-toolbox @openzeppelin/contracts
+   npx hardhat
+   ```
 
+2. **Config:** Edit `hardhat-config/hardhat.config.js` (add private key).
 
-Full deps: `npm i @openzeppelin/contracts @nomicfoundation/hardhat-toolbox`
+3. **Deploy:**
+   ```
+   npx hardhat run scripts/deploy.js --network baseSepolia
+   ```
+
+4. **Mint NFT:**
+   ```
+   const contract = await ethers.getContractAt("BaseNFT", "DEPLOYED_ADDRESS");
+   await contract.mint(userAddress, "ipfs://Qm...");
+   ```
+
+## Full Guide
+
+### Deploy
+- Compile: `npx hardhat compile`
+- Deploy: `npx hardhat run scripts/deploy.js --network baseSepolia`
+- Verify: Base Sepolia Etherscan (tx hash)
+
+### Contract
+- `BaseNFT.sol`: Ownable ERC721URIStorage minter (`mint(to, uri)`).
+
+### Structure
+```
+.
+├── contracts/BaseNFT.sol
+├── hardhat-config/hardhat.config.js
+├── scripts/deploy.js
+└── README.md
+```
+
+**Base ready!** 🚀
