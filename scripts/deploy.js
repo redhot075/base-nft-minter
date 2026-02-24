@@ -1,0 +1,1 @@
+const hre = require("hardhat");\n\nasync function main() {\n  const BaseNFT = await hre.ethers.getContractFactory("BaseNFT");\n  const baseNFT = await BaseNFT.deploy();\n  await baseNFT.waitForDeployment();\n  console.log("BaseNFT deployed to:", await baseNFT.getAddress());\n}\n\nmain().catch((error) => {\n  console.error(error);\n  process.exitCode = 1;\n});
