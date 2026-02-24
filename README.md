@@ -1,6 +1,6 @@
 # Base NFT Minter Starter Kit
 
-ERC721 minter for Base L2 (Sepolia/Mainnet). Deploy + mint NFTs with URI support.
+ERC721 minter for Base L2 (Sepolia/Mainnet). Deploy + mint NFTs with URI.
 
 ## Quick Start
 
@@ -11,7 +11,7 @@ ERC721 minter for Base L2 (Sepolia/Mainnet). Deploy + mint NFTs with URI support
    npx hardhat
    ```
 
-2. **Config:** Edit `hardhat-config/hardhat.config.js` (add private key).
+2. **Config:** Edit `hardhat-config/hardhat.config.js` (private key).
 
 3. **Deploy:**
    ```
@@ -29,7 +29,7 @@ ERC721 minter for Base L2 (Sepolia/Mainnet). Deploy + mint NFTs with URI support
 ### Deploy
 - Compile: `npx hardhat compile`
 - Deploy: `npx hardhat run scripts/deploy.js --network baseSepolia`
-- Verify: Base Sepolia Etherscan (tx hash)
+- Verify: Base Sepolia explorer (tx hash).
 
 ### Contract
 - `BaseNFT.sol`: Ownable ERC721URIStorage minter (`mint(to, uri)`).
@@ -44,6 +44,3 @@ ERC721 minter for Base L2 (Sepolia/Mainnet). Deploy + mint NFTs with URI support
 ```
 
 **Base ready!** 🚀
-# Test signed commit\nSigned!
-Verified GPG key uploaded ✅
-GPG key uploaded to GitHub ✅ All commits verified!
